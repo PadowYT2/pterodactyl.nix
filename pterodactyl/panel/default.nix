@@ -11,13 +11,13 @@
 }:
 stdenvNoCC.mkDerivation (finalAttrs: {
   pname = "pterodactyl-panel";
-  version = "1.15.1";
+  version = "1.15.3";
 
   src = fetchFromGitHub {
     owner = "pterodactyl";
     repo = "panel";
     tag = "v${finalAttrs.version}";
-    hash = "sha256-9ifhOX7nXUj+ZSAHdgO1RRwL2Z7PurqoKhFmJ7p06Uk=";
+    hash = "sha256-dSJKgnTlkSSzzZxhuNemA6Q4OZoBmPkndE+H6tJnZr8=";
   };
 
   buildInputs = [php83];
@@ -36,7 +36,7 @@ stdenvNoCC.mkDerivation (finalAttrs: {
     composerNoScripts = true;
     composerStrictValidation = true;
     strictDeps = true;
-    vendorHash = "sha256-+q2e5R/YMzg8PttAA1lA+bANE6IZiDT0EybGeUwVHaU=";
+    vendorHash = "sha256-QkAJSaOgBfBoMfoQyjY5tc4Q8z/P1b+qEimWygNLhFk=";
   };
 
   offlineCache = fetchYarnDeps {
